@@ -3,10 +3,13 @@ Goo Types:
 There are two types of goo. Normal Goo and Terrain goo. 
 
 ![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/gooblock.png?raw=true)
-Normal goo will randomly turn any adjacent block into goo. 
+Normal goo: Goo will randomly turn any adjacent block into goo. The original blockstate and tile entity data are remembered, and can be restored by melting the goo using an item or block that melts goo. If the goo block is broken, this remembered data is lost. 
 
 ![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/gooblockterrain.png?raw=true)
-Terrain goo will ignore air blocks. 
+Terrain goo: Works the same as Normal Goo but will ignore air blocks. 
+
+![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/gooblockfrozen.png?raw=true)
+Frozen goo: Frozen goo will not spread, but eventually defrosts after a random amount of time. 
 
 Some notes about Goo:
 
