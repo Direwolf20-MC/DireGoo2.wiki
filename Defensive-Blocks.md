@@ -1,0 +1,9 @@
+The following blocks are added to help defend/fight back against the goo. Some of these blocks require Forge Energy (FE), which this mod does not create in any way. Grab any mod that adds FE generators (Such as Mekanism or Powah). 
+
+Most of the ways these blocks operate is configurable. See the config options page for more details. 
+
+![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/antigoobeacon.png?raw=true)
+Anti-Goo Beacon: This block prevents the spread of goo in a 5x5x5 area around itself. Existing goo will not be removed. This block requires AntiGoo dust as a fuel source. 
+
+![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/antigoofieldgen.png?raw=true)
+Anti-Goo Field Generator: This block is the Tier-2 version of the Anti-Goo Beacon. It receives FE (Forge Energy) and protects a configurable area. At most, it can protect a 25x25x25 area. Each block protected by this field costs RF. The larger the field, the larger the RF/Tick draw. 
