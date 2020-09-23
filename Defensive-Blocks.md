@@ -11,3 +11,14 @@ Anti-Goo Field Generator: This block is the Tier-2 version of the Anti-Goo Beaco
 ![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/gnt_side.png?raw=true)
 GNT: GNT is an Explosive that removes goo in <Radius> and freezes goo in <Radius+1>. There are 4 tiers, which affects the radius of the blast. 
 
+![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/goodetector.png?raw=true)
+GooDetector: Emits a redstone signal if there is a gooblock in any of the 6 cardinal directions around this block.
+
+![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/gooliminationfieldgen.png?raw=true)
+Goolimination Field Generator: The end game for Goo. Activating this block immediately halts all goo spread in the entire world, and forces goo to instead start melting automatically. This block requires a significant amount of RF to operate. 
+
+![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/turretblock.png?raw=true)
+Turret: The goo turret will automatically scan for goo in a radius around itself and either melt or freeze the goo it finds depending upon which core is placed inside it. A power amplifier placed inside is required and affects the range of the turret. Higher tier amplifiers will allow it to melt goo in a larger radius. Antigoo Dust can be placed in the turret to temporarily increase its firing speed.  The dust is consumed as a result of this. 
+
+![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/zapperturretblock_front.png?raw=true)
+Zapper Turret: The zapper turret is a directional turret, melting or freezing all goo in the direction it faces. Power amplifiers can be used to increase the range of this turret, and focus lenses can be used to increase its radius. 
