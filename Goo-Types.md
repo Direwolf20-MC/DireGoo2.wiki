@@ -9,7 +9,7 @@ Normal goo: Goo will randomly turn any adjacent block into goo. The original blo
 Terrain goo: Works the same as Normal Goo but will ignore air blocks. 
 
 ![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/gooblockfrozen.png?raw=true)
-Frozen goo: Frozen goo will not spread, but eventually defrosts after a random amount of time. 
+Frozen goo: Frozen goo will not spread, but eventually defrosts after a random amount of time. Both types of goo can be frozen using certain items or blocks.
 
 Some notes about Goo:
 
