@@ -7,3 +7,7 @@ Anti-Goo Beacon: This block prevents the spread of goo in a 5x5x5 area around it
 
 ![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/antigoofieldgen.png?raw=true)
 Anti-Goo Field Generator: This block is the Tier-2 version of the Anti-Goo Beacon. It receives FE (Forge Energy) and protects a configurable area. At most, it can protect a 25x25x25 area. Each block protected by this field costs RF. The larger the field, the larger the RF/Tick draw. 
+
+![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/block/gnt_side.png?raw=true)
+GNT: GNT is an Explosive that removes goo in <Radius> and freezes goo in <Radius+1>. There are 4 tiers, which affects the radius of the blast. 
+
