@@ -19,7 +19,7 @@ Focus: An item used to augment some items/blocks, typically affecting the radius
 Goonade: An explosive item that, when thrown, will melt goo in a radius around the impact site
 
 ![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/item/goonadefreeze.png?raw=true)
-Freezing Goonade: An explosive item that, when thrown, will freez goo in a radius around the impact site
+Freezing Goonade: An explosive item that, when thrown, will freeze goo in a radius around the impact site
 
 ![](https://github.com/Direwolf20-MC/DireGoo2/blob/master/src/main/resources/assets/diregoo/textures/item/gooremover.png?raw=true)
 Goo Remover: A low powered way of removing goo. Fires a shot of antigoo in the direction the player is looking, and melts any goo it comes into contact with. Requires RF. 
