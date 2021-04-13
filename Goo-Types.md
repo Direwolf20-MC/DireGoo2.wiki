@@ -14,7 +14,7 @@ Frozen goo: Frozen goo will not spread, but eventually defrosts after a random a
 Some notes about Goo:
 
 Goo can only spread in a range around players. This range is set in the config file and defaults to 100. 
-Goo cannot be added to worldgen at this time, but this is a planned future config option. 
+Goo can be added to worldgen via a config option, but for obvious safety reasons this is disabled by default. Enable it if you want worldgen. Each type of goo has its own worldgen options.  
 Goo is not craftable and cannot be silk touched. 
 Breaking goo with a pickaxe will destroy the original block that was consumed, but will drop an item which is used to craft all the other items in this mod.
 
